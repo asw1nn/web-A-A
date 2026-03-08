@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Departments – Arms &amp; Ammunition SBU – BEL</title>
+  <meta name="description" content="Departments within the Arms and Ammunition Strategic Business Unit, Bharat Electronics Limited." />
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+
+      <!-- Brand / Logo -->
+      <a href="index.html" class="brand">
+        <img src="logo/BEL-Logo-PNG.png" alt="Bharat Electronics Limited Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Arms &amp; Ammunition</span>
+          <span class="brand-tagline">Strategic Business Unit – BEL</span>
+        </div>
+      </a>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Navigation -->
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#mission">Mission</a></li>
+          <li><a href="index.html#values">Values</a></li>
+          <li><a href="departments.html" class="active">Departments</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ============================================================
+       PAGE BANNER
+       ============================================================ -->
+  <section class="page-banner">
+    <!-- Effects -->
+    <div class="radar-bg"></div>
+    <div class="missile-trail m1"></div>
+    <div class="missile-trail m2"></div>
+    <div class="missile-trail m3"></div>
+
+    <div class="container relative-z">
+      <h1>Our Departments</h1>
+      <p>Explore the specialised teams driving the Arms &amp; Ammunition SBU.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DEPARTMENTS GRID
+       ============================================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="departments-grid">
+
+        <!-- ——————————————————————————
+             DEPARTMENT 1 — D&E
+             —————————————————————————— -->
+        <!-- EDIT DEPARTMENT DESCRIPTION HERE -->
+        <article class="dept-card reveal">
+          <div class="dept-icon">⚙️</div>
+          <h3>D&amp;E</h3>
+          <p class="dept-full-name">Development &amp; Engineering</p>
+          <p class="dept-desc">
+            Responsible for the core design and engineering of weapon systems,
+            sub‑assemblies, and ammunition products from concept to production‑ready
+            prototypes.
+          </p>
+          <!-- Expandable detail area -->
+          <div class="dept-detail" id="detail-dne">
+            <div class="dept-detail-inner">
+              The D&amp;E department houses multi‑disciplinary engineering teams
+              covering mechanical, electronics, and embedded systems design. They
+              work closely with DRDO labs and armed forces representatives to ensure
+              products meet stringent operational requirements.
+            </div>
+          </div>
+          <button class="dept-toggle" onclick="toggleDetail('detail-dne', this)">
+            Learn more <span class="arrow">▼</span>
+          </button>
+        </article>
+
+        <!-- ——————————————————————————
+             DEPARTMENT 2 — Testing
+             —————————————————————————— -->
+        <!-- EDIT DEPARTMENT DESCRIPTION HERE -->
+        <article class="dept-card reveal">
+          <div class="dept-icon">🔬</div>
+          <h3>Testing</h3>
+          <p class="dept-full-name">Testing &amp; Evaluation</p>
+          <p class="dept-desc">
+            Conducts comprehensive environmental, functional, and reliability testing
+            to validate product performance against military standards.
+          </p>
+          <div class="dept-detail" id="detail-testing">
+            <div class="dept-detail-inner">
+              Equipped with specialised climate chambers, vibration tables, EMI/EMC
+              test setups, and ballistic ranges, the Testing department ensures every
+              product is battle‑proven before field deployment.
+            </div>
+          </div>
+          <button class="dept-toggle" onclick="toggleDetail('detail-testing', this)">
+            Learn more <span class="arrow">▼</span>
+          </button>
+        </article>
+
+        <!-- ——————————————————————————
+             DEPARTMENT 3 — Purchase
+             —————————————————————————— -->
+        <!-- EDIT DEPARTMENT DESCRIPTION HERE -->
+        <article class="dept-card reveal">
+          <div class="dept-icon">📋</div>
+          <h3>Purchase</h3>
+          <p class="dept-full-name">Procurement &amp; Supply Chain</p>
+          <p class="dept-desc">
+            Manages vendor relations, raw‑material procurement, and supply chain
+            logistics to ensure timely availability of components.
+          </p>
+          <div class="dept-detail" id="detail-purchase">
+            <div class="dept-detail-inner">
+              The Purchase department works within the framework of government
+              procurement guidelines, managing vendor development, rate contracts,
+              and import substitution initiatives under the Make in India programme.
+            </div>
+          </div>
+          <button class="dept-toggle" onclick="toggleDetail('detail-purchase', this)">
+            Learn more <span class="arrow">▼</span>
+          </button>
+        </article>
+
+        <!-- ——————————————————————————
+             DEPARTMENT 4 — PMG
+             —————————————————————————— -->
+        <!-- EDIT DEPARTMENT DESCRIPTION HERE -->
+        <article class="dept-card reveal">
+          <div class="dept-icon">📊</div>
+          <h3>PMG</h3>
+          <p class="dept-full-name">Project Management Group</p>
+          <p class="dept-desc">
+            Oversees project timelines, milestones, deliverables, and stakeholder
+            coordination across all active programmes.
+          </p>
+          <div class="dept-detail" id="detail-pmg">
+            <div class="dept-detail-inner">
+              PMG ensures that projects are delivered on time and within budget by
+              employing structured project management practices, risk management
+              protocols, and cross‑functional coordination mechanisms.
+            </div>
+          </div>
+          <button class="dept-toggle" onclick="toggleDetail('detail-pmg', this)">
+            Learn more <span class="arrow">▼</span>
+          </button>
+        </article>
+
+        <!-- ——————————————————————————
+             DEPARTMENT 5 — PDG
+             —————————————————————————— -->
+        <!-- EDIT DEPARTMENT DESCRIPTION HERE -->
+        <article class="dept-card reveal">
+          <div class="dept-icon">🚀</div>
+          <h3>PDG</h3>
+          <p class="dept-full-name">Product Development Group</p>
+          <p class="dept-desc">
+            Drives new product ideation, technology scouting, and prototype
+            development to expand the SBU's product portfolio.
+          </p>
+          <div class="dept-detail" id="detail-pdg">
+            <div class="dept-detail-inner">
+              PDG collaborates with academic institutions, defence research
+              organisations, and industry partners to identify emerging technologies
+              and translate them into market‑ready defence products.
+            </div>
+          </div>
+          <button class="dept-toggle" onclick="toggleDetail('detail-pdg', this)">
+            Learn more <span class="arrow">▼</span>
+          </button>
+        </article>
+
+        <!-- ——————————————————————————
+             DEPARTMENT 6 — QA
+             —————————————————————————— -->
+        <!-- EDIT DEPARTMENT DESCRIPTION HERE -->
+        <article class="dept-card reveal">
+          <div class="dept-icon">🏅</div>
+          <h3>QA</h3>
+          <p class="dept-full-name">Quality Assurance</p>
+          <p class="dept-desc">
+            Enforces quality management systems, audits, and compliance checks to
+            uphold the highest standards across all products.
+          </p>
+          <div class="dept-detail" id="detail-qa">
+            <div class="dept-detail-inner">
+              The QA department maintains ISO and military quality certifications,
+              conducts internal audits, manages customer quality feedback, and
+              drives continuous improvement through CAPA and lean processes.
+            </div>
+          </div>
+          <button class="dept-toggle" onclick="toggleDetail('detail-qa', this)">
+            Learn more <span class="arrow">▼</span>
+          </button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Copyright &copy; Arms and Ammunition &ndash; Bharat Electronics Limited</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT
+       ============================================================ -->
+  <script>
+    /* ---------- Mobile Navigation Toggle ---------- */
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks   = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+      });
+    });
+
+    /* ---------- Scroll‑Reveal Observer ---------- */
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver  = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    /* ---------- Expandable Department Cards ---------- */
+    function toggleDetail(id, btn) {
+      const detail = document.getElementById(id);
+      const arrow  = btn.querySelector('.arrow');
+
+      detail.classList.toggle('open');
+      arrow.classList.toggle('rotated');
+
+      btn.firstChild.textContent = detail.classList.contains('open')
+        ? 'Show less '
+        : 'Learn more ';
+    }
+  </script>
+
+</body>
+</html>
